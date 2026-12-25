@@ -25,4 +25,4 @@ Ceiling: the test plans' own 5-replication means (training seeds) have Spearman 
 Spread of the reference means over the 200 test plans (sd): 1.146 min per order.
 Common level error of the GP at 200 plans, mean(prediction - reference) per repeat: -4.31 to +8.93 min per order (it comes from the 5 training seeds and is shared by all plans).
 GP at 200 plans, fitted length scales (inputs scaled to [0, 1]), median over repeats: f1 0.52, f2 0.57, f3 1.15; nugget (normalized units) median 0.0132.
-Fit and predict time per emulator, mean over all fits: linear 0.00 s, quadratic 0.00 s, gp 0.35 s, mlp 1.51 s.
+Fit and predict time per emulator, mean over all fits: linear 0.00 s, quadratic 0.00 s, gp 0.34 s, mlp 1.47 s.

@@ -1,4 +1,4 @@
-# Simulations (405,100 runs, 230 s with 4 workers, 2.27 ms per run per worker)
+# Simulations (405,100 runs, 177 s with 4 workers, 1.75 ms per run per worker)
 
 Plan family: share of the repair crew at machine A on days 1, 2, 3, each in [0.25, 0.85]. Output: mean wait per order (min), 3 days.
 
