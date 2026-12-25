@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+course-code/
+Policy_Code_*.py
+Main_Code_*.py
+*.rar
+*.xlsx
+*.log
+.DS_Store
